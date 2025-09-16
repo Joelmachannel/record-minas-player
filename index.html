@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Record Minas – Ao Vivo</title>
+  <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+  <style>
+    body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h2 {
+      color: #B71C1C;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 16px;
+      margin-bottom: 20px;
+      text-align: center;
+      max-width: 800px;
+    }
+    .player-container {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    video {
+      width: 100%;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h2>📺 Record Minas – Ao Vivo</h2>
+  <p>Acompanhe a transmissão ao vivo da Record Minas diretamente pelo nosso site. Conteúdo atualizado em tempo real.</p>
+
+  <div class="player-container">
+    <video id="player" playsinline controls autoplay>
+      <source src="https://www.embedtv.net/embed/record-minas" type="video/mp4" />
+    </video>
+  </div>
+
+  <script src="https://cdn.plyr.io/3.7.8/plyr.js"></script>
+  <script>
+    const player = new Plyr('#player', {
+      controls: ['play', 'progress', 'current-time', 'fullscreen'],
+      autoplay: true
+    });
+  </script>
+</body>
+</html>
